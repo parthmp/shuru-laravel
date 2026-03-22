@@ -2,11 +2,13 @@
 
 namespace App\Http\Controllers;
 
+use App\Events\TestEvent;
 use Illuminate\Http\Request;
 
 class ApiController extends Controller{
-
+	
     public function index(Request $request){
+		//TestEvent::dispatch('from index method');
 		return 'index method to show all data'; //GET
 	}
 
